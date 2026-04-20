@@ -4,6 +4,8 @@ Student OS is a production-style React application built for the **Building Web 
 
 This app brings those workflows into one authenticated dashboard with persistent storage, protected routes, and modular CRUD flows. It is designed to demonstrate strong React fundamentals, clean component architecture, and a backend-ready data layer.
 
+## Video Link - https://www.loom.com/share/b8c5dd3c6cd4480988c9f5832f15e290
+
 ## Problem Statement
 
 ### Who is the user?
